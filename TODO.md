@@ -1,0 +1,6 @@
+- [x] Step 1: Clean up conflicting CSS rules for .fa-bars and .fa-xmark in style.css
+- [x] Step 2: Test responsiveness on desktop, tablet, mobile 
+- [x] Step 3: Fix JS hamburger menu functionality (function name mismatch)
+- [x] Step 5: Ensure mobile nav text left-aligned
+- [x] Step 7: Add mobile padding for side spacing
+- [x] Step 8: Complete

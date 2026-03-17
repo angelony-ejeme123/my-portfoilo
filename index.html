@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>Portfolio Homepage</title>
+  <link rel="icon" class="icons" href="asset/AngelDev (1).png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+        <img src="asset/AngelDev.png" class="logo" alt="Logo">
+        <div class="nav-links">
+          <header id="header">
+          <i class="fa-solid fa-bars menu-btn" onclick="openMenu()"></i>
+          <ul id="navLinks">
+           <li> <a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#Testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+              <i class="fa-solid fa-xmark close-btn" onclick="closeMenu()"></i>
+            </ul>   
+        </div>
+        <button class="theme-toggle" onclick="toggleTheme()">
+<span id="theme-icon"><img src="asset/sun.png" alt="Sun" id="theme-img"></span>
+       <!-- /button>
+        <button class="hamburger" onclick="toggleNav()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button> < -->
+    </nav>
+    </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">    
+    <div class="hero-text">
+      <h1>Angel<br>Onyejeme</h1>
+      <p>Hello! I'm Angel, a dedicated frontend developer with a passion for crafting intuitive and visually appealing user interfaces. With expertise in modern web technologies, I bring ideas to life through clean, efficient code.</p>
+      <span class="star"></span>
+    </div>
+
+    <div class="hero-image">
+      <img src="asset/angel.png" alt="Profile">
+    </div>
+  </section>
+
+<section class="about" id="about">
+  <div class="container">
+
+    <!-- LEFT CONTENT -->
+    <div class="about-text">
+      <span class="section-title">More About Myself</span>
+
+      <h1> I bridge the gap between imagination and the browser.</h1>
+
+      <p>
+       I'm a Front-End Developer with a passion for crafting clear, high-impact, and interactive digital experiences. I don't just write code; I build interfaces that feel natural to use and impossible to ignore. My goal is to turn complex ideas into pixel-perfect reality.
+      </p>
+
+      <div class="stats">
+        <div>
+          <h2>985+</h2>
+          <span>Complete Projects</span>
+        </div>
+        <div>
+          <h2>4.9/5</h2>
+          <span>Average Rating</span>
+        </div>
+        <div>
+          <h2>535+</h2>
+          <span>Happy Clients</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div class="about-image">
+      <img src="asset/about.png" alt="Developer working">
+    </div>
+
+  </div>
+</section>
+
+
+<section class="skills" id="skills">
+  <span class="pill">Skills</span>
+  <h1>My Expertise</h1>
+  
+  <div class="skills-container">
+    
+    <!-- Frontend Developer -->
+    <div class="skill-category">
+      <div class="category-header">
+        <span class="category-icon">💻</span>
+        <h3>Frontend Developer</h3>
+      </div>
+      <p class="category-desc">Focuses on the user interface, performance, and accessibility of web applications.</p>
+      
+      <div class="skill-group">
+        <h4>Languages</h4>
+        <div class="skill-tags">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript ES6+</span>
+        </div>
+      </div>
+      
+      <div class="skill-group">
+        <h4>Frameworks</h4>
+        <div class="skill-tags">
+          <span>React.js</span>
+          <span>Vue.js</span>
+          <span>Angular</span>
+        </div>
+      </div>
+      
+      <div class="skill-group">
+        <h4>Responsive Design</h4>
+        <div class="skill-tags">
+          <span>Mobile-first</span>
+          <span>CSS Grid</span>
+          <span>Flexbox</span>
+        </div>
+      </div>
+      
+      <div class="skill-group">
+        <h4>Version Control</h4>
+        <div class="skill-tags">
+          <span>Git</span>
+          <span>GitHub</span>
+          <span>GitLab</span>
+        </div>
+      </div>
+      
+      <div class="skill-group">
+        <h4>Performance</h4>
+        <div class="skill-tags">
+          <span>Dev Tools</span>
+          <span>Lazy Loading</span>
+          <span>Code Splitting</span>
+        </div>
+      </div>
+      
+      <div class="skill-group">
+        <h4>Design Tools</h4>
+        <div class="skill-tags">
+          <span>Figma</span>
+          <span>Adobe XD</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Front Desk / Community Lead -->
+    <div class="skill-category">
+      <div class="category-header">
+        <span class="category-icon">🤝</span>
+        <h3>Front Desk / Community Lead</h3>
+      </div>
+      <p class="category-desc">Focuses on the "Human API"—the smooth operation of the physical space and first impressions.</p>
+      
+      <div class="skill-group">
+        <h4>Communication</h4>
+        <div class="skill-tags">
+          <span>Call Routing</span>
+          <span>Email Correspondence</span>
+          <span>Professional Writing</span>
+        </div>
+      </div>
+      
+      <div class="skill-group">
+        <h4>Documentation</h4>
+        <div class="skill-tags">
+          <span>SOPs</span>
+          <span>Digital Filing</span>
+          <span>Record Keeping</span>
+        </div>
+      </div>
+      
+      <div class="skill-group">
+        <h4>Conflict Resolution</h4>
+        <div class="skill-tags">
+          <span>De-escalation</span>
+          <span>Empathy</span>
+          <span>Poise</span>
+        </div>
+      </div>
+      
+      <div class="skill-group">
+        <h4>Task Management</h4>
+        <div class="skill-tags">
+          <span>Calendar Sync</span>
+          <span>Travel Logistics</span>
+          <span>Facility Coordination</span>
+        </div>
+      </div>
+      
+      <div class="skill-group">
+        <h4>Member Relations</h4>
+        <div class="skill-tags">
+          <span>Onboarding</span>
+          <span>Community Building</span>
+          <span>Customer Relations</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- IT Instructor -->
+    <div class="skill-category">
+      <div class="category-header">
+        <span class="category-icon">🎓</span>
+        <h3>IT Instructor</h3>
+      </div>
+      <p class="category-desc">Focuses on simplifying complex concepts and empowering students.</p>
+      
+      <div class="skill-group">
+        <h4>Curriculum Development</h4>
+        <div class="skill-tags">
+          <span>Lesson Plans</span>
+          <span>Hands-on Labs</span>
+          <span>Course Design</span>
+        </div>
+      </div>
+      
+      <div class="skill-group">
+        <h4>Technical Translation</h4>
+        <div class="skill-tags">
+          <span>APIs</span>
+          <span>Closures</span>
+          <span>Beginner-Friendly</span>
+        </div>
+      </div>
+      
+      <div class="skill-group">
+        <h4>Public Speaking</h4>
+        <div class="skill-tags">
+          <span>Audience Engagement</span>
+          <span>Classroom Management</span>
+          <span>Presentation</span>
+        </div>
+      </div>
+      
+      <div class="skill-group">
+        <h4>Mentorship</h4>
+        <div class="skill-tags">
+          <span>Code Reviews</span>
+          <span>Feedback</span>
+          <span>Guidance</span>
+        </div>
+      </div>
+      
+      <div class="skill-group">
+        <h4>Learning Management</h4>
+        <div class="skill-tags">
+          <span>Canvas</span>
+          <span>Moodle</span>
+          <span>Google Classroom</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="services" id="projects">
+  <span class="pill">Services</span>
+  <h1>My Specializations</h1>
+
+  <div class="services-grid">
+
+    <!-- CARD 1 -->
+    <div class="service-card">
+      <div class="image-wrap">
+        <img src="asset/mulit-website.netlify.app_.png" alt="Website Design">
+        <div class="icon">
+          🌐
+        </div>
+      </div>
+
+      <div class="content">
+        <h3>University Website</h3>
+        <p>A modern, responsive interface for a major university website</p>
+      </div>
+      <div class="tech-tags">
+       <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+        </div>
+        <a href="https://mulit-website.netlify.app/" class="project-link">View Project →</a>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="service-card">
+      <div class="image-wrap">
+        <img src="asset/IT Instructor.jpg" alt="Mobile App Design">
+        <div class="icon">
+          📱
+        </div>
+      </div>
+      <div class="content">
+        <h3>IT Instructor</h3>
+        <h4>Scratch Programming</h4>
+        <p>Teaching kids fundamentals of logic and design through coding.</p>
+      </div>
+      <div class="tech-tags">
+       <span>Scratch</span><span>Teaching</span>
+        </div>
+        <a href="https://drive.google.com/file/d/1EcZh4vKo3Ul4ncA_28yzEZS3rhWvwaXb/view?usp=sharing" class="project-link">View Project →</a>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="service-card">
+      <div class="image-wrap">
+        <img src="asset/Frontdesk.jpg" alt="Web App Design">
+        <div class="icon">
+          📊
+        </div>
+      </div>
+
+      <div class="content">
+        <h3>Front Desk</h3>
+        <p>Front Desk & Community Coordinator: Managing high-volume communications, digital documentation, and seamless guest experiences for the innovation ecosystem.</p>
+      </div>
+      <div class="tech-tags">
+       <span>Scratch</span><span>Teaching</span>
+        </div>
+        <a href="#" class="project-link">View Project →</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials" id="Testimonials">
+  <span class="pill">Testimonials</span>
+  <h1>What People Say</h1>
+  
+  <div class="testimonial-slider">
+    <div class="testimonial-slide active">
+      <div class="testimonial-content">
+        <p class="quote">An instructor who actually makes sense. Complex code became easy to understand.</p>
+        <span class="author">- Former Student</span>
+      </div>
+    </div>
+    
+    <div class="testimonial-slide">
+      <div class="testimonial-content">
+        <p class="quote">Incredible attention to detail on the frontend. The UI was pixel-perfect.</p>
+        <span class="author">- Sarah Johnson, Project Manager</span>
+      </div>
+    </div>
+    
+    <div class="testimonial-slide">
+      <div class="testimonial-content">
+        <p class="quote">Handled high-pressure situations with total professionalism.</p>
+        <span class="author">- Michael Great, Office Manager</span>
+      </div>
+    </div>
+    <div class="testimonial-slide">
+      <div class="testimonial-content">
+        <p class="quote">Not just an instructor, but a mentor who truly cares about the success of every student in the room.</p>
+        <span class="author">- Michael Great, Office Manager</span>
+      </div>
+    </div>
+    <div class="testimonial-slide">
+      <div class="testimonial-content">
+        <p class="quote">The glue that holds this hub together. Always professional, organized, and remarkably calm during our busiest events.</p>
+        <span class="author">-Community Member</span>
+      </div>
+    </div>
+    <div class="testimonial-slide">
+      <div class="testimonial-content">
+        <p class="quote">Rarely do you find a developer who has both the technical logic and a keen eye for modern aesthetics.</p>
+        <span class="author">- Creative Director</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slider Controls -->
+  <div class="slider-controls">
+    <button class="slider-btn" onclick="prevSlide()">❮</button>
+    <button class="slider-btn" onclick="nextSlide()">❯</button>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="contact" id="contact">
+  <span class="pill">Contact</span>
+  <h1>Let's Connect</h1>
+  
+  <div class="contact-container">
+    <div class="contact-info">
+      <p class="contact-text">I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions. Let's build something amazing together!</p>
+      
+      <div class="contact-links">
+        <a href="mailto:angelonyejeme@gmail.com" class="contact-link">
+          <span class="link-icon">📧</span>
+          <span>angelonyejeme@gmail.com</span>
+        </a>
+        <a href="tel:+23490166898025" class="contact-link">
+          <span class="link-icon">📱</span>
+          <span>+234 901 6689 8025</span>
+        </a>
+        <a href="https://www.linkedin.com/in/onyejeme-angel-424b983b3/" target="_blank" class="contact-link">
+          <span class="link-icon">💼</span>
+          <span>LinkedIn</span>
+        </a>
+        <a href="https://github.com/angelony-ejeme123" target="_blank" class="contact-link">
+          <span class="link-icon">💻</span>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+    
+    <div class="contact-actions">
+      <a href="https://forms.gle/uuWUK4F2mnq2pma27" target="_blank" class="contact-btn primary">
+        Send a Message
+      </a>
+      <a href="cv/My_Professional_CV.pdf" download class="contact-btn secondary">
+        Download CV
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-logo">
+      <img src="asset/AngelDev.png" alt="Logo">
+    </div>
+    <p class="footer-text">© 2026 Angel Onyejeme. All rights reserved.</p>
+    <div class="footer-social">
+      <a href="https://www.linkedin.com/in/onyejeme-angel-424b983b3/" target="_blank" class="social-link">LinkedIn</a>
+      <a href="https://github.com/angelony-ejeme123" target="_blank" class="social-link">GitHub</a>
+      <a href="https://www.instagram.com/angelonyejeme/" target="_blank" class="social-link">Instagrm</a>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+  // Theme Toggle Functionality
+  function toggleTheme() {
+    const body = document.body;
+    const themeIcon = document.getElementById('theme-icon');
+    
+    body.classList.toggle('light-theme');
+    
+    // Save preference to localStorage
+    if (body.classList.contains('light-theme')) {
+      localStorage.setItem('theme', 'light');
+      themeIcon.querySelector('#theme-img').src = 'asset/moon.png';
+    } else {
+      localStorage.setItem('theme', 'dark');
+      themeIcon.querySelector('#theme-img').src = 'asset/sun.png';
+    }
+  }
+  
+  // Check saved theme preference on page load
+  document.addEventListener('DOMContentLoaded', function() {
+    const savedTheme = localStorage.getItem('theme');
+    const themeIcon = document.getElementById('theme-icon');
+    
+    if (savedTheme === 'light') {
+      document.body.classList.add('light-theme');
+      themeIcon.querySelector('#theme-img').src = 'asset/moon.png';
+    } else {
+      themeIcon.querySelector('#theme-img').src = 'asset/sun.png';
+    }
+  });
+
+  
+  // Testimonial Slider
+  let currentSlide = 0;
+  const slides = document.querySelectorAll('.testimonial-slide');
+  
+  function nextSlide() {
+    slides[currentSlide].classList.remove('active');
+    currentSlide = (currentSlide + 1) % slides.length;
+    slides[currentSlide].classList.add('active');
+  }
+  
+  function prevSlide() {
+    slides[currentSlide].classList.remove('active');
+    currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+    slides[currentSlide].classList.add('active');
+  }
+
+  function toggleNav() {
+    document.querySelector('.navLinks').classList.toggle('active');
+    document.querySelector('.hamburger').classList.toggle('active');
+  }
+
+  //  mobile responsive menu functions
+  var navLinks = document.getElementById("navLinks")
+
+    function openMenu(){
+         navLinks.style.right="0";
+    }
+    
+    function closeMenu(){
+         navLinks.style.right="-200px";
+    }
+
+    // Select the navbar element
+const header = document.getElementById('header');
+
+// Add a scroll event listener to the window
+window.addEventListener('scroll', () => {
+    // Check if the vertical scroll position (scrollY) is greater than a certain threshold (e.g., 50 pixels)
+    if (window.scrollY > 50) {
+        header.classList.add('scrolled'); // Add the 'scrolled' class
+    } else {
+        header.classList.remove('scrolled'); // Remove the 'scrolled' class if at the top
+    }
+});
+</script>
+
+
+</body>
+</html>
